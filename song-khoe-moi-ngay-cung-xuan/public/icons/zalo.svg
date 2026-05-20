@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Zalo">
+  <defs>
+    <linearGradient id="zaloBlue" x1="18" y1="10" x2="78" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a8cff"/>
+      <stop offset="1" stop-color="#0068ff"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0057d9" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect x="9" y="13" width="78" height="66" rx="24" fill="url(#zaloBlue)" filter="url(#softShadow)"/>
+  <path d="M28 76c8-1 14-4 18-9l-17-2c-1 4-2 7-1 11z" fill="#0068ff"/>
+  <path d="M24 36h23v6L33 56h14v7H23v-6l14-14H24v-7zm31 0h7v27h-7V36zm11 13c0-8 6-14 14-14 4 0 8 1 11 4l-4 5c-2-2-4-3-7-3-4 0-7 3-7 8s3 8 7 8c3 0 5-1 7-3l4 5c-3 3-7 5-12 5-8 0-13-6-13-15z" fill="#fff"/>
+  <circle cx="58.5" cy="29.5" r="3.5" fill="#fff"/>
+</svg>
